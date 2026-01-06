@@ -1,3 +1,4 @@
+import 'dotenv/config'
 import http from 'node:http'
 import path, { dirname } from 'node:path'
 import { fileURLToPath } from 'url'
@@ -6,7 +7,7 @@ import { getResponse } from './utils/getResponse.js'
 import { getType } from './utils/getContenttypes.js'
 import { getPrice } from './api/stockapi.js'
 
-const PORT = 8000
+const PORT = process.env.PORT || 8000
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = dirname(__filename)
 console.log(__dirname)
